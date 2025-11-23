@@ -1,0 +1,36 @@
+2025-11-23T13:53:31.589Z [info]: HTTP POST /api/auth/login
+2025-11-23T13:54:31.504Z [info]: HTTP POST /api/auth/register
+2025-11-23T13:54:31.726Z [info]: User '1' registered organisation.
+2025-11-23T13:55:03.155Z [info]: HTTP POST /api/auth/login
+2025-11-23T13:55:03.367Z [info]: User '1' logged in.
+2025-11-23T13:55:16.197Z [info]: HTTP GET /api/employees
+2025-11-23T13:55:25.497Z [info]: HTTP GET /api/teams
+2025-11-23T13:56:11.070Z [info]: HTTP POST /api/employees
+2025-11-23T13:56:11.089Z [info]: User '1' added a new employee with ID 1.
+2025-11-23T13:56:18.540Z [info]: HTTP GET /api/employees
+2025-11-23T13:56:21.889Z [info]: HTTP GET /api/teams
+2025-11-23T13:57:42.122Z [info]: HTTP POST /api/teams
+2025-11-23T13:57:42.138Z [info]: User '1' added a new team with ID 1.
+2025-11-23T13:57:45.207Z [info]: HTTP GET /api/teams
+2025-11-23T13:57:53.943Z [info]: HTTP GET /api/employees
+2025-11-23T13:58:25.386Z [info]: HTTP POST /api/employees
+2025-11-23T13:58:25.426Z [info]: User '1' added a new employee with ID 2.
+2025-11-23T13:58:30.304Z [info]: HTTP GET /api/employees
+2025-11-23T13:58:33.524Z [info]: HTTP GET /api/teams
+2025-11-23T13:58:37.670Z [info]: HTTP GET /api/teams
+2025-11-23T14:02:00.533Z [info]: HTTP GET /api/employees
+2025-11-23T14:07:33.786Z [info]: HTTP POST /api/auth/register
+2025-11-23T14:07:37.048Z [info]: HTTP POST /api/auth/register
+2025-11-23T14:07:57.568Z [info]: HTTP POST /api/auth/login
+2025-11-23T14:07:57.682Z [info]: User '1' logged in.
+2025-11-23T14:08:04.865Z [info]: HTTP GET /api/employees
+2025-11-23T14:08:29.109Z [info]: HTTP POST /api/employees
+2025-11-23T14:08:29.131Z [info]: User '1' added a new employee with ID 3.
+2025-11-23T14:08:34.307Z [info]: HTTP GET /api/employees
+2025-11-23T14:08:37.469Z [info]: HTTP GET /api/teams
+2025-11-23T14:09:12.406Z [info]: HTTP POST /api/teams
+2025-11-23T14:09:12.444Z [info]: User '1' added a new team with ID 2.
+2025-11-23T14:10:31.151Z [info]: HTTP GET /api/teams
+2025-11-23T14:11:27.795Z [info]: HTTP GET /api/employees
+2025-11-23T14:11:30.857Z [info]: HTTP GET /api/employees
+2025-11-23T14:11:34.555Z [info]: HTTP GET /api/teams
